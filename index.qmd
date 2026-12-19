@@ -6,22 +6,24 @@ theme: minty
 
 ![](images/clipboard-799555881.webp)
 
-## Pod 1 
+## Pod 4
 
-This page serves to organize links and resources that will be used throughout the year.
+Pod 4 is designed to support intermediate learners who want to strengthen their skills in MATLAB and/or Python. We will meet weekly (excluding holidays) for group sessions in which 1-2 learners will present a programming concept in either MATLAB or Python using a framework provided by Devin and Duncan. Depending on the language selected for the presentation, Duncan and Devin will provide supplemental material for the other language.
 
-## Teaching Assistants: 
+## Teaching Assistants:
 
-Alexandra Reed, BS
+[Devin S. Austin, PhD](https://www.linkedin.com/in/devinaustins/)
 
-[Madeline Ratoza, PT, DPT, PhD](https://www.madelineratoza.com/)
+Devin Austin is a fourth-year TA for ReproRehab and is leading the intermediate MATLAB/Python pod for the second time. He recently earned his PhD from the University of Delaware, where his research focused on the impact of stroke on the use of proprioception during online movement control. He now works as a data scientist for Jazz Pharmaceuticals.
+
+[Duncan T. Tulimieri, PhD](https://www.linkedin.com/in/duncan-tulimieri/)
+
+Duncan Tulimieri is a fifth year TA and second year Lead TA for ReproRehab. He earned his PhD in neuromechanics in 2024 where he defended his dissertation about training and assessing proprioception in individuals with chronic stroke using a robotic exoskeleton. Currently, he is a Senior Quantitative Developer.
 
 ## Resources and Links
 
-[Syllabus](https://docs.google.com/document/d/19pez6JVym8xbMrJAHm7beY213i19g4MF/edit?usp=sharing&ouid=116572267343073467545&rtpof=true&sd=true)
+[Syllabus](https://docs.google.com/spreadsheets/d/1d6GqmADbLlgF06_1E-Ixy1rWnv4BhEME/edit?usp=drive_link&ouid=104541738166223844785&rtpof=true&sd=true)
 
-Slack Channel
+[Recorded Meetings](https://drive.google.com/drive/folders/1_pyXL-G3RlXqxbyJbXUSXDp7wgNf3e-d?usp=drive_link)
 
-[ReproRehab Github](https://github.com/reprorehab/reprorehab2026-pod1)
-
-[Google Drive](https://drive.google.com/drive/folders/1LEQUHGL-NXa6rSw6Od74OalAv0U6V_bR)
+[ReproRehab GitHub](https://github.com/reprorehab/2026-pod4)

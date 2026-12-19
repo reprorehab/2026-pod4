@@ -20,7 +20,7 @@ Throughout the year, you can return here to:
 ## Course Resources
 
 Additional course information—including the syllabus, recordings, meeting links, and shared resources—is available on the Pod 4 website.
-xxx
+https://reprorehab.github.io/2026-pod4/
 
 
 ---
